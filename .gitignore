@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite (lab DB tự tạo)
+*.db
+
+# Node / React — bo qua moi thu muc node_modules (bat ky cap nao)
+**/node_modules/
+node_modules/
+victim-site/frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+victim-site/frontend/build/
+
+# CRA env overrides (giữ .env PORT nếu bạn commit; bỏ comment dòng dưới nếu muốn ignore toàn bộ .env)
+# .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Log demo attacker (có thể bỏ dòng này nếu muốn commit file rỗng mẫu)
+attacker-site/server/hacked_logs.txt
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+.history/
